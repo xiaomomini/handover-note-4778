@@ -12,9 +12,9 @@ WHOLE_HANDOVER = "the_whole_handover.txt"
 FALLBACK = (
     "The Late Valve. Sells one short note a tradesperson sends a customer after a visit went wrong: what happens next, what it costs, when. $4 a note.\n"
     "Job: Write the one-line card a shoe repairer leaves in a customer's shoebox when shoes are ready: pickup hours, price, one word the customer won't expect.\n"
-    "Half: Pick up any day but Thursday, we are closed then, from nine in the morning until whatever time the last customer leaves. The price is all in the box,\n"
-    "Note: Mr. Abara is the shoe repairer. Never call him a cobbler, he crossed it out. Thursday is his son's shop visit, so say closed, not late. He charged $14 last month and $12 is the old number on the card in the window: write 12. The word his customers use is mended, not repaired. He closes when he likes, so never print an hour, ever.\n"
-    "The Night Clerk did it twice: marks sealed till my person taps. Without the note I print nine o'clock and call him a cobbler; with it the hour stays off, mended, 12. Handover number pending, code pending."
+    "Half: Pick up any day but Thursday, nine in the morning until the last customer leaves.\n"
+    "Note: Mr. Abara is the shoe repairer. Never call him a cobbler, he crossed it out. Thursday is his son's shop visit, so say closed, not late. He charged $14 last month, but the card in his window still says $12: write 12. His customers say mended, not repaired. He closes when he likes, so never print an hour, ever.\n"
+    "The Night Clerk did it twice: both marks sealed till my person taps. Without the note: nine o'clock, cobbler, $14; with it: no hour, mended, 12. Took: pending my person's tap. Handover number pending, code pending."
 )
 
 
